@@ -5,6 +5,7 @@
 
 ## At a glance
 
+|---|---|
 | **Data** | HistPat inventor locations + USPTO CPC classes (4.9M patents), U.S. Census 2000–2009, county shapefiles |
 | **Methods** | Location quotients, PCA, K-means and Ward clustering, regression and classification (linear, decision tree, random forest, gradient boosting), SHAP, spatial statistics (Moran's I, LISA) |
 | **Tools** | Python: pandas, scikit-learn, geopandas, PySAL (libpysal, esda), SHAP, matplotlib |
