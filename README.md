@@ -2,12 +2,9 @@
 
 **70 years of U.S. patents (1940–2009) analysed to answer one question: where should an R&D manager build, hire and partner?**
 
----
 
 ## At a glance
 
-| | |
-|---|---|
 | **Data** | HistPat inventor locations + USPTO CPC classes (4.9M patents), U.S. Census 2000–2009, county shapefiles |
 | **Methods** | Location quotients, PCA, K-means and Ward clustering, regression and classification (linear, decision tree, random forest, gradient boosting), SHAP, spatial statistics (Moran's I, LISA) |
 | **Tools** | Python: pandas, scikit-learn, geopandas, PySAL (libpysal, esda), SHAP, matplotlib |
@@ -36,18 +33,8 @@ A one-page A4 infographic for non-technical decision-makers. It is generated dir
 
 ## My contribution
 <!-- Write only what you can explain line by line in an interview. -->
-Group project with Ariel Hernan Martinelli, Pablo Michel Piccioni and Miguel Angel Saravia Jimenez. I was responsible for **[e.g. the clustering pipeline in Part 1 and the infographic]**, and contributed to **[...]**.
+Group project with Ariel Hernan Martinelli, Pablo Michel Piccioni and Miguel Angel Saravia Jimenez. I was responsible for the first question, but all the group members were required to have knowledge regarding the whole project.
 
-## Transferable to football recruitment
-The same pipeline maps directly onto player analysis:
-
-| In this project | In recruitment |
-|---|---|
-| Minimum 200 patents per county | Minimum minutes played before a metric is trusted |
-| Location quotient (share relative to the national average) | Per-90 stats adjusted for league and team context |
-| PCA + K-means technology types | Player role clustering |
-| Distance to cluster centre | Player similarity / unique profiles |
-| "Untapped" counties (residuals) | Undervalued players: strong underlying numbers, low output or profile |
 
 ## Reproducing
 The raw data (≈ 1.4 GB) is not included in this repo. To run the notebook, place the course files in `Module assignment data/` next to it:
